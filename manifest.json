@@ -15,6 +15,11 @@
     "path": "image-finder/"
   },
   {
+    "name": "the-wealth-experiment",
+    "label": "The Wealth Experiment",
+    "path": "the-wealth-experiment/"
+  },
+  {
     "name": "truehuman",
     "label": "Truehuman",
     "path": "truehuman/"
